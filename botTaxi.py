@@ -5,8 +5,8 @@ from telethon import TelegramClient, events
 from telethon.tl.types import PeerChannel, PeerChat
 
 # =================== TELEGRAM API ===================
-api_id = 35463473
-api_hash = '9df5be2a354edc9b5c1c6cc7603752a7'
+api_id = 32273163
+api_hash = 'e0886c748ad88579d5b49ab11e46c3ec'
 
 # Telegram session nomi
 client = TelegramClient('taxi_session', api_id, api_hash)
